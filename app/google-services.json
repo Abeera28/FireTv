@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "679402778622",
+    "project_id": "firetv-f43e2",
+    "storage_bucket": "firetv-f43e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:679402778622:android:e4c4c2df1de62a01619aaf",
+        "android_client_info": {
+          "package_name": "com.example.firetv"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVRu5QRftp70ttuHyYXq936fOv_Kq0oWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
